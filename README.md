@@ -165,6 +165,7 @@
 - [Onlook](https://github.com/onlook-dev/onlook) - Open-source visual editor where you design on a live React app and AI edits the code. `Apache-2.0`
 - [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli) - Command-line renderer from Mermaid text to SVG, PNG or PDF, handy for agent output. `MIT`
 - [Playwright](https://playwright.dev) - Browser automation that agents use to screenshot HTML designs and check layouts. `Apache-2.0`
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop workspace for turning design briefs into editable HTML interfaces with AI agents. `MIT`
 
 ## More lists from Levni-Dev
 
