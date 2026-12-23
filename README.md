@@ -6,7 +6,7 @@
 
 **Open-source design tools and openly licensed design resources: editors, icons, illustrations, fonts, colour, creative code. For people and for AI agents.**
 
-[Suggest a project](../../issues/new?template=suggest.yml) · [How we curate](CONTRIBUTING.md) · [More lists](#more-lists-from-levni-dev) · [levni.dev](https://levni.dev)
+[Suggest a project](https://github.com/Levni-Dev/awesome-open-design/issues/new?template=suggest.yml) · [How we curate](CONTRIBUTING.md) · [More lists](#more-lists-from-levni-dev) · [Read it on the web](https://levni.dev/lists/open-design/)
 
 </div>
 
@@ -46,6 +46,7 @@
 - [drawDB](https://www.drawdb.app) - Browser database schema designer that exports SQL, no sign-up needed. `AGPL-3.0`
 - [MyPaint](https://mypaint.app) - Lightweight painting app with an infinite canvas and pressure-sensitive brushes. `GPL-2.0`
 - [Scribus](https://www.scribus.net) - Desktop publishing for print layouts, with CMYK colour and PDF export. `GPL-2.0`
+- [LibreSprite](https://libresprite.github.io) - Pixel art and sprite animation editor, forked from the last GPL version of Aseprite. `GPL-2.0`
 
 ## Open illustration libraries
 
@@ -72,6 +73,14 @@
 - [Ionicons](https://ionic.io/ionicons) - Outline, filled and sharp icons for web, iOS and Android. `MIT`
 - [Simple Icons](https://simpleicons.org) - Single-colour SVG logos of popular brands; brand marks stay trademarks of their owners. `CC0-1.0`
 - [game-icons.net](https://game-icons.net) - 4,000+ one-colour icons for games and illustrations, recolourable online. `CC BY 3.0`
+- [Boxicons](https://boxicons.com) - Web icons on a 24px grid with brand logos; the free packs are open, a paid tier adds more styles. `MIT`
+- [coolicons](https://coolicons.cool) - 2,000+ icons in five styles with sharp, regular or round corners, for code and Figma. `MIT`
+- [Octicons](https://primer.style/octicons/) - GitHub's own interface icons as SVG, with packages for several frameworks. `MIT`
+- [AnimateIcons](https://animateicons.in) - 1,500 animated icons for React, Vue, Angular and plain JavaScript, each tuned by hand. `MIT`
+- [Its Hover](https://itshover.com) - React icons that animate on interaction; copy the source and change the motion. `Apache-2.0`
+- [Devicon](https://devicon.dev) - Logos of programming languages and developer tools as SVG and font; marks belong to their owners. `MIT`
+- [SVGL](https://svgl.app) - Searchable library of brand logos as SVG; marks belong to their owners. `MIT`
+- [Lobe Icons](https://icons.lobehub.com) - Logos of AI models and providers for React or as static files; marks belong to their owners. `MIT`
 
 ## Open fonts & type
 
@@ -104,9 +113,11 @@
 - [OPENRNDR](https://openrndr.org) - Kotlin framework for creative coding, live-coding and real-time graphics. `BSD-2-Clause`
 - [nannou](https://nannou.cc) - Creative coding framework for Rust, with Processing-style sketches and GPU rendering. `MIT`
 - [NodeBox](https://www.nodebox.net) - Node-based generative design app that outputs vectors. `GPL-2.0`
-- [Shader Park](https://shader-park.com) - Write 3D shapes in JavaScript-like code that compiles to GLSL. `MIT`
+- [Shader Park](https://shaderpark.com) - Write 3D shapes in JavaScript-like code that compiles to GLSL. `MIT`
 - [Motion Canvas](https://motioncanvas.io) - Code animated vector graphics in TypeScript with a live editor and video export. `MIT`
 - [Lottie Web](https://airbnb.io/lottie/) - Plays After Effects animations exported as JSON in the browser. `MIT`
+- [css-doodle](https://css-doodle.com) - Web component that draws generative patterns from CSS rules on a grid. `MPL-2.0`
+- [prettymaps](https://github.com/marceloprates/prettymaps) - Python library that draws poster-like maps from OpenStreetMap data. `AGPL-3.0`
 
 ## Design systems & UI kits
 
@@ -120,6 +131,7 @@
 - [Open Props](https://open-props.style) - Ready-made CSS custom properties for colours, easings, shadows and sizes. `MIT`
 - [Material Web](https://github.com/material-components/material-web) - Material 3 components as framework-free web components. `Apache-2.0`
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework, used here as a design-token base. `MIT`
+- [Style Dictionary](https://styledictionary.com) - Builds one set of design tokens into code for web, iOS, Android and more. `Apache-2.0`
 
 ## Mockups & open assets
 
@@ -136,7 +148,7 @@
 - [libvips](https://www.libvips.org) - Streaming image library that processes large files with low memory. `LGPL-2.1`
 - [resvg](https://github.com/linebender/resvg) - Small, accurate SVG renderer that turns SVG into PNG from the CLI or as a library. `Apache-2.0`
 - [VTracer](https://www.visioncortex.org/vtracer-docs) - Converts raster images into SVG, including full-colour ones. `MIT`
-- [oxipng](https://github.com/shssoichiro/oxipng) - Multithreaded lossless PNG optimiser written in Rust. `MIT`
+- [oxipng](https://github.com/oxipng/oxipng) - Multithreaded lossless PNG optimiser written in Rust. `MIT`
 - [rembg](https://github.com/danielgatis/rembg) - Removes image backgrounds locally via CLI, library or server; model weights carry their own terms. `MIT`
 - [libjxl](https://github.com/libjxl/libjxl) - Reference encoder and decoder for JPEG XL. `BSD-3-Clause`
 - [FFmpeg](https://ffmpeg.org) - Command-line tool for converting, cutting and filtering video, audio and image sequences. `LGPL-2.1`
@@ -183,7 +195,7 @@ The banner above was drawn by [Levni](https://levni.dev), an open-source design 
 
 ## Contributing
 
-Found something open that belongs here, or made it yourself? [Suggest it](../../issues/new?template=suggest.yml) in one minute, or read [how we curate](CONTRIBUTING.md). Every accepted suggestion is credited.
+Found something open that belongs here, or made it yourself? [Suggest it](https://github.com/Levni-Dev/awesome-open-design/issues/new?template=suggest.yml) in one minute, or read [how we curate](CONTRIBUTING.md). Every accepted suggestion is credited.
 
 ---
 
