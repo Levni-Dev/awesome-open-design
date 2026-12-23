@@ -1141,6 +1141,16 @@
    "stars": 103274,
    "pushed": "2026-12-23",
    "category": "Design for agents"
+  },
+  {
+   "name": "Orkas",
+   "url": "https://github.com/Orkas-AI/Orkas",
+   "repo": "Orkas-AI/Orkas",
+   "desc": "Desktop workspace for turning design briefs into editable HTML interfaces with AI agents",
+   "license": "MIT",
+   "stars": 7692,
+   "pushed": "2026-12-03",
+   "category": "Design for agents"
   }
  ],
  "hosted": []
